@@ -276,7 +276,7 @@
     color:var(--text);margin:3px 0 3px;line-height:1.3;
   }
   .step p{margin:0;font-size:1.05rem;line-height:1.65;color:var(--text-muted);max-width:62ch;}
-  .step .ph{font-size:.78rem;color:var(--text-faint);letter-spacing:.04em;}
+  .step .ph,.theme-row .ph{font-size:.78rem;color:var(--text-faint);letter-spacing:.04em;font-weight:400;}
 
   .card p.closing{
     margin:16px 0 0;padding-top:14px;border-top:1px solid var(--border);
@@ -649,7 +649,7 @@
         <button class="nav-item" data-target="phase-3">3 &middot; Low-Fi<span class="status-dot complete"></span></button>
         <button class="nav-item" data-target="phase-4">4 &middot; High-Fi<span class="status-dot complete"></span></button>
         <button class="nav-item" data-target="phase-5">5 &middot; Evaluation<span class="status-dot complete"></span></button>
-        <button class="nav-item" data-target="phase-6">6 &middot; Reflection<span class="status-dot pending"></span></button>
+        <button class="nav-item" data-target="phase-6">6 &middot; Reflection<span class="status-dot complete"></span></button>
         <button class="nav-item" data-target="team">Team</button>
       </nav>
     </div>
@@ -1715,10 +1715,111 @@
     <!-- PHASE 6 -->
     <section id="phase-6" class="phase-section">
       <div class="eyebrow">Phase 6</div>
-      <h1>Final Reflection</h1>
-      <div class="status-pill"><span class="status-dot pending"></span>Not started</div>
-      <p>What we'd do differently, what we learned about the design process, and where Busy Bee could go from here.</p>
-      <div class="placeholder">Coming soon.</div>
+      <h1>Final Presentation and Reflection</h1>
+      <div class="status-pill"><span class="status-dot complete"></span>Complete</div>
+      <p>The whole semester condensed into one 25 slide deck and a live demo. It walks from the problem and the seven interviews, through the sketches, the paper prototype and the Figma build, to the usability sessions and the revised prototype clicked through in front of the room. The deck is below in full, along with what the process changed about the product and where we would take it next.</p>
+
+      <div class="statline">
+        <div><b>25</b><span>Slides</span></div>
+        <div><b>3</b><span>Presenters</span></div>
+        <div><b>20:40</b><span>Runtime budget</span></div>
+        <div><b>3:30</b><span>Live demo</span></div>
+        <div><b>5</b><span>Phases covered</span></div>
+      </div>
+
+      <div class="subtabs" role="tablist">
+        <button class="subtab active" data-panel="p6-deck">The Presentation</button>
+        <button class="subtab" data-panel="p6-reflect">Reflection</button>
+        <button class="subtab" data-panel="p6-next">What We'd Build Next</button>
+        <button class="subtab" data-panel="p6-docs">Documents</button>
+      </div>
+
+      <!-- THE PRESENTATION -->
+      <div class="subpanel active" data-panel="p6-deck">
+        <h2>How the talk is built</h2>
+        <p>Three parts, split evenly between us, each person presenting the phases they did the most work in. Twenty minutes and forty seconds of material in a twenty-five minute slot, which leaves room for questions at the end from all three of us.</p>
+        <div class="theme-list">
+          <div class="theme-row"><span class="tid">01</span><div><h4>Motivation and research <span class="ph">Slides 1 to 9 &middot; Omar &middot; 6:35</span></h4><p>Why every tool people already have describes the past, what the seven contextual inquiry interviews turned up, the nine themes off the affinity wall, and the three personas the design had to answer to.</p></div></div>
+          <div class="theme-row"><span class="tid">02</span><div><h4>Prototyping <span class="ph">Slides 10 to 17 &middot; Nolan &middot; 6:00</span></h4><p>Twenty-four divergent sketches, the single converged design assembled out of all three sets, the paper prototype with the arrows covered up, the six task cognitive walkthrough, and the clickable Figma build that answers what it found.</p></div></div>
+          <div class="theme-row"><span class="tid">03</span><div><h4>Evaluation and live demo <span class="ph">Slides 18 to 25 &middot; Evan &middot; 8:05</span></h4><p>Six participants, three tasks, the seven issues and what we did about each, the System Usability Scale result, and three and a half minutes of the revised prototype driven live.</p></div></div>
+        </div>
+
+        <div class="card" style="margin-top:22px">
+          <h3>Why we cut it down</h3>
+          <p>The first version of this deck ran to fifty-six slides. It covered everything, and that was the problem: at twenty-five minutes it would have been read rather than presented. The condensed version merges Phase 3 and Phase 4 into one prototyping block, drops the slides that repeated what this portfolio already shows, and keeps every number and every decision that someone could reasonably ask about. The long version still exists for us, and the full detail behind every claim is on the other tabs of this site.</p>
+        </div>
+
+        <h2>A look at the deck</h2>
+        <p>Eight slides out of the twenty-five. Click any one to see it full size, or open the whole presentation from the Documents tab.</p>
+        <div class="scr-grid four">
+          <figure class="scr-fig"><img class="zoomable" src="phase6/img/slide-02.jpg" alt="Roadmap slide showing the three parts of the talk and who presents each" loading="lazy"><figcaption><b><span class="scr-num">02</span>Roadmap</b>The three parts, and who presents each</figcaption></figure>
+          <figure class="scr-fig"><img class="zoomable" src="phase6/img/slide-03.jpg" alt="Slide titled Every tool describes the past, covering popular times, posted wait times and reviews" loading="lazy"><figcaption><b><span class="scr-num">03</span>The problem</b>Why popular times, posted waits and reviews all describe the past</figcaption></figure>
+          <figure class="scr-fig"><img class="zoomable" src="phase6/img/slide-07.jpg" alt="Slide listing the nine affinity themes T1 through T9 with their design implications" loading="lazy"><figcaption><b><span class="scr-num">07</span>Nine themes</b>Every theme with the design implication we committed to</figcaption></figure>
+          <figure class="scr-fig"><img class="zoomable" src="phase6/img/slide-12.jpg" alt="Convergence slide showing the paper prototype and which teammate each feature came from" loading="lazy"><figcaption><b><span class="scr-num">12</span>Convergence</b>One design, and which sketch set each feature came from</figcaption></figure>
+          <figure class="scr-fig"><img class="zoomable" src="phase6/img/slide-17.jpg" alt="Slide listing the six cognitive walkthrough issues F1 to F6 and what was done about each" loading="lazy"><figcaption><b><span class="scr-num">17</span>Issues addressed</b>Four fixed, two partly, labeled rather than rounded up</figcaption></figure>
+          <figure class="scr-fig"><img class="zoomable" src="phase6/img/slide-20.jpg" alt="Slide listing the seven usability issues with severity and the outcome of each" loading="lazy"><figcaption><b><span class="scr-num">20</span>Seven issues</b>Four changed, three left alone on purpose</figcaption></figure>
+          <figure class="scr-fig"><img class="zoomable" src="phase6/img/slide-21.jpg" alt="System Usability Scale slide showing an average of 84.7 against the benchmark of 68" loading="lazy"><figcaption><b><span class="scr-num">21</span>SUS result</b>84.7 average, and what the number does not tell us</figcaption></figure>
+          <figure class="scr-fig"><img class="zoomable" src="phase6/img/slide-24.jpg" alt="Reflection slide covering what the design process changed about the product" loading="lazy"><figcaption><b><span class="scr-num">24</span>Reflection</b>What the process changed about the product</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- REFLECTION -->
+      <div class="subpanel" data-panel="p6-reflect">
+        <h2>What the process changed about the product</h2>
+        <p>Three things we would not have known if we had skipped straight from the idea to the build, and one question the process could not answer.</p>
+
+        <div class="card">
+          <h3>The research changed what we were building</h3>
+          <p>We came into Phase 2 thinking the problem was information: people do not know how busy a place is, so give them a number. The interviews said otherwise. The problem was trust. Not one participant gave an unqualified yes to a crowdsourced app, and every one of them attached a condition to it: a timestamp, a reporter count, a moderation policy, an existing community, or a two week trial before they would rely on it. That single finding turned the visible age on a score, the reporter count and the trust score from polish into the center of the design. If we had built the obvious version of this app, it would have shipped the number and left out the only part people said they needed.</p>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3>Evaluating our own design was not enough</h3>
+          <p>The cognitive walkthrough in Phase 3 was useful and it was honest, and it still only found one kind of problem. Walking our own paper prototype surfaced missing confirmations, unclear labels and an unexplained trust score, all of them failures of reasoning that we could catch by thinking carefully. Six strangers in Phase 5 found something else entirely: hit areas too small to aim at, a button the same gray as the panel behind it, and a gesture the screen invited but did not support. Those are physical, and no amount of careful thinking would have produced them, because we already knew where everything was. Both rounds were real, and we needed both.</p>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3>We would test earlier, and with the same people twice</h3>
+          <p>Looking back across the six phases, every round of evaluation changed the design more than the round of design that preceded it. The walkthrough reshaped the Figma build, and the usability sessions reshaped it again. If we ran this project a second time we would put something in front of a user in week three rather than week ten, even if that something was a stack of paper. We would also bring the same participants back for a second session, because every finding we have is a first impression from a person who had never seen the app before, and none of it tells us what happens on the fifth visit.</p>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3>The one question the process could not answer</h3>
+          <p>The fourth objective we set in Phase 2 was to avoid the empty map, on the grounds that an app with nobody posting is worse than no app at all. A usability study cannot test that. Six people completing three tasks on a prototype tells us the interface works; it tells us nothing about whether a real crowd would ever show up, or keep showing up. That is the risk the whole product rests on, and it is still open.</p>
+        </div>
+      </div>
+
+      <!-- WHAT'S NEXT -->
+      <div class="subpanel" data-panel="p6-next">
+        <h2>What we would build with another semester</h2>
+        <p>Four things we scoped out rather than forgot. Each one traces back to a theme from the Phase 2 affinity wall or to a sketch that did not survive convergence, and each one is tagged with where it came from.</p>
+        <div class="theme-list">
+          <div class="theme-row"><span class="tid">T7</span><div><h4>One tap reporting from a notification</h4><p>The only useful moment is before someone leaves, and by then they are already moving. Reporting has to reach people while they are walking rather than waiting for them to open the app, which means the report has to happen on the lock screen.</p></div></div>
+          <div class="theme-row"><span class="tid">T8</span><div><h4>Share a place into a group chat</h4><p>Participants already warn each other about crowds constantly. They just do it privately and do not call it reporting. A share path makes posting cost nothing extra, because it rides on something people are doing anyway.</p></div></div>
+          <div class="theme-row"><span class="tid">O6</span><div><h4>Heat map and side by side compare</h4><p>From Omar's original eight sketches, and cut during convergence to keep the first build simple. It gives a faster read across several places at once instead of one pin at a time, which is how people actually choose between two options.</p></div></div>
+          <div class="theme-row"><span class="tid">T6</span><div><h4>A personal walk-away threshold</h4><p>Walk-away times across our participants ran from zero to forty-five minutes. One badge cannot serve Maya, who pads against every unknown, and Jordan, who decides while already walking. The threshold has to belong to the person, not to the app.</p></div></div>
+        </div>
+
+        <div class="card" style="margin-top:22px">
+          <h3>Where this leaves Busy Bee</h3>
+          <p>What exists today is a clickable prototype that six people got through without help and rated 84.7 on the System Usability Scale, backed by seven interviews, nine themes, three personas, two rounds of evaluation, and a list of design changes with the reasoning for each one written down rather than assumed. What does not exist is a working app with real reports in it. The design process answered every question it was built to answer, and the one it could not answer is the one we would start on next.</p>
+        </div>
+      </div>
+
+      <!-- DOCUMENTS -->
+      <div class="subpanel" data-panel="p6-docs">
+        <p>The final presentation, as a PDF for reading and as the original slide deck.</p>
+        <div class="doclist">
+          <a href="docs/BusyBee_Phase6_Final_Presentation.pdf" target="_blank" rel="noopener">
+            <span class="kind">PDF</span>Phase 6: Final Presentation, the complete deck covering motivation, research, prototyping, evaluation, reflection and next steps
+            <span class="note">25 slides</span>
+          </a>
+          <a href="docs/BusyBee_Phase6_Presentation_Condensed.pptx">
+            <span class="kind">PPTX</span>Phase 6: Final Presentation, the editable PowerPoint source with the speaker notes and per-slide timings
+            <span class="note">4.0 MB</span>
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- TEAM -->
